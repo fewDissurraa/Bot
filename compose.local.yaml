@@ -1,0 +1,18 @@
+networks:
+  default:
+    driver: bridge
+
+services:
+
+  bot:
+    image: bot-local:latest
+    build:
+      dockerfile: Dockerfile
+    container_name: bot-local
+    ports:
+      - "8080:8080"
+      - "9001:9001"
+    env_file:
+      - .env
+    networks:
+      - default

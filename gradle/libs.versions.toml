@@ -1,0 +1,11 @@
+[versions]
+kotlin = "2.0.20"
+spring = "3.4.4"
+kotlin-logging = "7.0.3"
+kotlin-coroutines = "1.20.2"
+
+
+[libraries]
+spring-boot = { module = "org.springframework.boot:spring-boot-starter", version.ref = "spring" }
+kotlin-logging = { module = "io.github.oshai:kotlin-logging", version.ref = "kotlin-logging" }
+kotlin-coroutines = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlin-coroutines" }

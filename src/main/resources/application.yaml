@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: Bot
+
+server:
+  port: 80
+
+bot:
+  secret-token: ${SECRET_TOKEN}
+  update-receive-method: POLLING
+  polling:
+    limit: 20
+    timeout: 3
+    rate: 100
+  webhook:
+    url: ${WEB_HOOK_URL}
+    on-set-error: INTERRUPT
+  channel-buffer-size: 100
+
+web-clients:
+  clients:
+    telegram:
+      base-url: https://api.telegram.org/bot${TELEGRAM_TOKEN}/
+
+springdoc:
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui
